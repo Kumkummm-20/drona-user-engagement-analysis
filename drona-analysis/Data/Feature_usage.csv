@@ -1,0 +1,11 @@
+feature_grouped,feature_used,usage_count
+Video,play_video,1174
+Video,pause_video,1068
+Course,click_courseware,700
+Course,close_courseware,389
+Video,load_video,367
+Info,click_info,306
+Info,click_progress,37
+Problem,problem_check,13
+Problem,problem_check_incorrect,6
+Problem,problem_check_correct,4

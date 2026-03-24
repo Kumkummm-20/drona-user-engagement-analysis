@@ -1,0 +1,11 @@
+feature_used,feature_grouped,avg_time
+problem_check_incorrect,Problem,37.4
+problem_check,Problem,36
+click_progress,Info,31.43
+play_video,Video,30.52
+close_courseware,Course,30.13
+click_info,Info,29.97
+click_courseware,Course,29.79
+pause_video,Video,29.1
+load_video,Video,29.06
+problem_check_correct,Problem,18.57
